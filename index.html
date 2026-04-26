@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oxnard Truck Service :: Oxnard Truck Service</title>
+  <meta name="description" content="Clean Truck Check (HD I/M) inspections done here!! 2681 Ventura Blvd Oxnard CA 93036 805-485-1575" />
+  <style>
+    :root {
+      --blue: #0b3a66;
+      --blue-2: #0f5b92;
+      --red: #d51e2f;
+      --ink: #172033;
+      --muted: #607086;
+      --soft: #f3f7fb;
+      --line: rgba(20, 38, 70, .12);
+      --white: #ffffff;
+      --shadow: 0 24px 70px rgba(10, 31, 55, .16);
+      --radius: 24px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(15, 91, 146, .18), transparent 34rem),
+        linear-gradient(180deg, #f8fbff 0%, #ffffff 48%, #f5f8fc 100%);
+      line-height: 1.65;
+    }
+
+    a { color: inherit; }
+
+    .top-strip {
+      background: linear-gradient(90deg, var(--blue), var(--blue-2));
+      color: white;
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+
+    .top-strip .inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 20px 42px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 34px;
+      align-items: center;
+      padding: 48px;
+      border: 1px solid var(--line);
+      border-radius: 34px;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,.96), rgba(255,255,255,.76)),
+        linear-gradient(135deg, rgba(11,58,102,.1), rgba(213,30,47,.06));
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero:before {
+      content: "";
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      border-radius: 999px;
+      background: rgba(213, 30, 47, .08);
+      right: -110px;
+      top: -110px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(213, 30, 47, .1);
+      color: var(--red);
+      font-weight: 800;
+      letter-spacing: .02em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(36px, 6vw, 68px);
+      line-height: .98;
+      letter-spacing: -.055em;
+      color: var(--blue);
+    }
+
+    .hero p {
+      font-size: 19px;
+      color: var(--muted);
+      margin: 20px 0 0;
+      max-width: 720px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 0 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 850;
+      box-shadow: 0 14px 30px rgba(11, 58, 102, .18);
+    }
+
+    .btn.primary { background: var(--red); color: white; }
+    .btn.secondary { background: white; color: var(--blue); border: 1px solid var(--line); }
+
+    .hero-card {
+      position: relative;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 18px;
+      box-shadow: 0 18px 50px rgba(10, 31, 55, .12);
+    }
+
+    .hero-card img {
+      width: 100%;
+      display: block;
+      border-radius: 20px;
+      border: 1px solid var(--line);
+      background: var(--soft);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 24px 0 0;
+    }
+
+    .mini-card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: 0 16px 40px rgba(10, 31, 55, .08);
+    }
+
+    .mini-card strong {
+      display: block;
+      color: var(--blue);
+      font-size: 13px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .mini-card span {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    section {
+      margin-top: 26px;
+      background: rgba(255,255,255,.86);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 34px;
+      box-shadow: 0 14px 42px rgba(10, 31, 55, .08);
+    }
+
+    h2, h3 {
+      margin: 0 0 16px;
+      color: var(--blue);
+      line-height: 1.1;
+      letter-spacing: -.03em;
+    }
+
+    h2 { font-size: clamp(28px, 4vw, 42px); }
+    h3 { font-size: 26px; }
+
+    .service-line {
+      background: linear-gradient(90deg, rgba(11,58,102,.08), rgba(213,30,47,.08));
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px 20px;
+      font-weight: 800;
+      color: var(--blue);
+      margin: 18px 0 0;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .callout {
+      background: linear-gradient(135deg, var(--blue), #092b4d);
+      color: white;
+      border-radius: 22px;
+      padding: 26px;
+      position: sticky;
+      top: 18px;
+    }
+
+    .callout p { margin: 0 0 16px; }
+
+    ul {
+      margin: 16px 0 0;
+      padding-left: 22px;
+    }
+
+    li { margin: 10px 0; }
+
+    .footer {
+      margin-top: 26px;
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer strong {
+      display: block;
+      color: var(--blue);
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 900px) {
+      .hero, .two-col { grid-template-columns: 1fr; }
+      .hero { padding: 32px; }
+      .info-grid { grid-template-columns: 1fr; }
+      .callout { position: static; }
+    }
+
+    @media (max-width: 560px) {
+      .page { padding: 18px 14px 34px; }
+      .hero, section { padding: 24px; border-radius: 22px; }
+      .cta-row { align-items: stretch; }
+      .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-strip">
+    <div class="inner">
+      <div>2681 Ventura Blvd Oxnard CA 93036</div>
+      <div><a href="tel:8054851575">805-485-1575</a></div>
+    </div>
+  </div>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="main-title">
+      <div>
+        <div class="eyebrow">Clean Truck Check (HD I/M)&nbsp; inspections done here!!</div>
+        <h1 id="main-title">Oxnard Truck Service</h1>
+        <p>Clean Truck Check (HD I/M)&nbsp; inspections done here!!&nbsp; No appointment needed</p>
+        <div class="cta-row">
+          <a class="btn primary" href="tel:8054851575">CALL 805-485-1575 for details</a>
+          <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=2681%20Ventura%20Blvd%20Oxnard%20CA%2093036">2681 Ventura Blvd Oxnard CA 93036</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://oxnardtruckservice.com/application/files/7117/4059/6240/smog_check_01-1.webp" alt="smog test" />
+      </div>
+    </section>
+
+    <div class="info-grid">
+      <div class="mini-card">
+        <strong>Address</strong>
+        <span>2681 Ventura Blvd Oxnard CA 93036</span>
+      </div>
+      <div class="mini-card">
+        <strong>Phone</strong>
+        <span><a href="tel:8054851575">805-485-1575</a></span>
+      </div>
+      <div class="mini-card">
+        <strong>Hours</strong>
+        <span>Mo-Fri 8AM-5PM</span>
+      </div>
+    </div>
+
+    <section>
+      <h2>Clean Truck Check (HD I/M)&nbsp; inspections done here!!</h2>
+      <p>Dieters Motors Independent is now offering Smog and Repair services for local Oxnard and Camarillo customers.</p>
+      <p>Our Smog Machine in Oxnard is ready and operational, we also offer discounts for first time customers ,</p>
+      <p>*</p>
+      <p><strong>CALL 805-485-1575 for details</strong></p>
+      <p>2681 Ventura Blvd Oxnard CA 93036</p>
+      <p>*</p>
+      <div class="service-line">DURAMAX TRUCKS SERVICE * CUMMINS TRUCKS SERVICE&nbsp; * POWERSTROKE TRUCK SERVICE&nbsp; * DIESEL CARS AND TRUCKS</div>
+    </section>
+
+    <section class="two-col">
+      <aside class="callout">
+        <p><strong>CALL&nbsp;805-485-1575</strong></p>
+        <p>Mo-Fri 8AM-5PM</p>
+        <p>2681 Ventura Blvd Oxnard CA 93036</p>
+      </aside>
+      <div>
+        <h3>OUR SERVICES</h3>
+        <p>- Mechanics&nbsp; - Car Checks&nbsp;- Oil and Break Checks&nbsp;- Breakdown Services&nbsp;-Tire Change&nbsp;- Battery Change</p>
+        <h3>Welcome to Dieters Motors Independent Clean Truck Check Inspections in Oxnard, Camarillo, and Ventura</h3>
+        <p>Elevate your fleet’s performance and compliance with our top-tier Clean Truck Check inspection services, proudly serving the vibrant communities of Oxnard, Camarillo, and Ventura. We specialize in delivering meticulous, reliable, and swift truck inspections designed to ensure your vehicles meet California’s stringent environmental standards while keeping your business running smoothly.</p>
+        <p>We understand the critical role your trucks play in driving your success. That’s why our expert technicians provide comprehensive Clean Truck Check inspections, scrutinizing every detail—from emissions systems to engine efficiency—to guarantee your fleet adheres to the California Air Resources Board (CARB) regulations.</p>
+        <p>Whether you’re navigating the bustling ports of Oxnard, the thriving industrial hubs of Camarillo, or the scenic routes of Ventura, our localized service ensures your trucks are road-ready, compliant, and eco-friendly.</p>
+      </div>
+    </section>
+
+    <section>
+      <h3>Why Choose Our Clean Truck Check Services?</h3>
+      <ul>
+        <li><strong>Expertise You Can Trust:</strong> Our certified inspectors bring years of experience, ensuring precise evaluations and actionable insights.</li>
+        <li><strong>Convenient Locations:</strong> Proudly serving Oxnard, Camarillo, and Ventura, we’re your neighborhood solution for fleet compliance.</li>
+        <li><strong>Fast Turnaround:</strong> Minimize downtime with our efficient inspection process, keeping your trucks rolling and your deadlines met.</li>
+        <li><strong>Eco-Conscious Commitment:</strong> Stay ahead of California’s clean air mandates while reducing your environmental footprint.</li>
+      </ul>
+      <p>Based in the heart of Ventura County, we cater to businesses of all sizes—from independent operators to large trucking fleets. Our Clean Truck Check inspections go beyond compliance; they’re an investment in your vehicles’ longevity, safety, and performance. We take pride in supporting the local economy by offering tailored solutions that align with the unique needs of Oxnard’s shipping industry, Camarillo’s manufacturing sector, and Ventura’s diverse commercial landscape.</p>
+      <h3>Seamless Service, Local Expertise</h3>
+      <p>Booking your Clean Truck Check inspection is simple. Contact us today to schedule an appointment at one of our convenient Oxnard, Camarillo, or Ventura locations. Our team is dedicated to providing exceptional customer service, transparent reporting, and peace of mind, so you can focus on what matters most—growing your business.</p>
+      <p>Drive confidently with Dieters Motors Independent, the premier choice for Clean Truck Check inspections in Ventura County. Let us help you stay compliant, competitive, and committed to a cleaner future. Call now 805-465-9700 or visit us at 2681 Ventura Blvd Oxnard CA 93036 for more details! No appointment needed!</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>2681 Ventura Blvd Oxnard CA 93036</strong>
+    Copyright 2026.
+  </footer>
+</body>
+</html>
